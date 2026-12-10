@@ -3344,7 +3344,8 @@
     "ENTOMB": 1409,
     "SANDSURGE": 1410,
     "TACHYONBEAM": 1411,
-    "LUNATICPULSE": 1412
+    "LUNATICPULSE": 1412,
+    "FAULTSTRESS": 1413
   },
   "heldItems": {
     "AIRBALLOON": 1,
